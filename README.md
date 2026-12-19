@@ -8,7 +8,7 @@ Background in Microsoft 365 administration and sales. Most at home as the link b
 
 **How I work**
 
-Claude Code does the heavy lifting. The decisions, the checks and the result are mine.
+Inspiration, decisions, checks and results are mine. Claude Code is the tool.
 
 **Things you can use today**
 
